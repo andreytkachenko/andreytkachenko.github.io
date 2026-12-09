@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AIDev — AI-инжиниринг на Rust</title>
-<meta name="description" content="AIDev — системы AI/ML, спроектированные на Rust: мультиобъектный трекинг, видеокодеки, суперрезольюция на GPU, распознавание речи в реальном времени.">
-<meta property="og:title" content="AIDev — AI-инжиниринг на Rust">
-<meta property="og:description" content="Системы AI/ML на Rust: MOT, видеокодеки, суперрезольюция на GPU, распознавание речи в реальном времени.">
+<title>AIDev — AI engineering in Rust</title>
+<meta name="description" content="AIDev — AI &amp; ML systems engineered in Rust: multi-object tracking, video codecs, GPU super-resolution, real-time speech-to-intent.">
+<meta property="og:title" content="AIDev — AI engineering in Rust">
+<meta property="og:description" content="AI &amp; ML systems engineered in Rust: MOT, video codecs, GPU super-resolution, real-time speech-to-intent.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.aidev.ru/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0e13'/%3E%3Cpath d='M20 48 L32 14 L44 48 M26 37 H38' stroke='%234da3ff' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
@@ -333,10 +333,10 @@ footer { margin-top: 110px; border-top: 1px solid var(--border); background: var
   <div class="container nav-inner">
     <a class="logo" href="#top"><span class="logo-mark">A</span>AIDev</a>
     <div class="nav-links">
-      <a href="#projects">Проекты</a>
-      <a href="#about">Обо мне</a>
-      <a href="/cv">Резюме</a>
-      <a class="nav-lang" href="/" title="English version"><span class="on">RU</span> / EN</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="/cv">CV</a>
+      <a class="nav-lang" href="/" title="Русская версия">RU / <span class="on">EN</span></a>
       <a class="nav-gh" href="https://github.com/andreytkachenko" target="_blank" rel="noopener">
         <svg viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
         GitHub
@@ -348,16 +348,16 @@ footer { margin-top: 110px; border-top: 1px solid var(--border); background: var
 <header class="hero" id="top">
   <div class="container hero-grid">
     <div>
-      <div class="overline">AI-инжиниринг — Rust в приоритете</div>
-      <h1>Системы AI,<br><span class="grad">спроектированные на Rust.</span></h1>
+      <div class="overline">AI engineering — Rust first</div>
+      <h1>AI systems,<br><span class="grad">engineered in Rust.</span></h1>
       <p class="lede">
-        Создаю продакшн <b>AI/ML-системы</b> — от видео-пайплайнов на GPU и
-        мультиобъектного трекинга до обработки речи в реальном времени — весь стек
-        на Rust: <b>без C, без Python-рантайма, без компромиссов</b>.
+        I build production <b>AI &amp; ML systems</b> — from GPU video pipelines and
+        multi-object tracking to real-time speech processing — with the full stack
+        in Rust: <b>no C, no Python runtime, no compromises</b>.
       </p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="#projects">Смотреть проекты <span class="arr">→</span></a>
-        <a class="btn btn-ghost" href="https://github.com/andreytkachenko" target="_blank" rel="noopener">GitHub-профиль</a>
+        <a class="btn btn-primary" href="#projects">View projects <span class="arr">→</span></a>
+        <a class="btn btn-ghost" href="https://github.com/andreytkachenko" target="_blank" rel="noopener">GitHub profile</a>
       </div>
     </div>
     <div class="term" aria-hidden="true">
@@ -367,12 +367,12 @@ footer { margin-top: 110px; border-top: 1px solid var(--border); background: var
       </div>
       <div class="term-body">
         <div class="ln t-cmd">cargo run --release --bin vacc -- street.h264</div>
-        <div class="ln t-out">backend: <span class="t-accent">vulkan</span> → инициализация OK <span class="t-dim">(0.41 с)</span></div>
-        <div class="ln t-out">300/300 кадров декодировано · <span class="t-ok">побайтовое совпадение с ffmpeg ✓</span></div>
+        <div class="ln t-out">backend: <span class="t-accent">vulkan</span> → init ok <span class="t-dim">(0.41 s)</span></div>
+        <div class="ln t-out">300/300 frames decoded · <span class="t-ok">byte-exact vs ffmpeg ✓</span></div>
         <div class="ln t-cmd">cargo test -p hhsr -- --ignored fft</div>
-        <div class="ln t-out">24 золотых теста против CPU-референса · <span class="t-ok">max err 0 ulp ✓</span></div>
+        <div class="ln t-out">24 golden tests vs CPU reference · <span class="t-ok">max err 0 ulp ✓</span></div>
         <div class="ln t-cmd">./voss run --array respeaker6 -- calc</div>
-        <div class="ln t-out">6 микрофонов · 2 говорящих отследжено · <span class="t-accent">RTF 0.31</span> <span class="t-dim">(RK3229, 4×A7)</span></div>
+        <div class="ln t-out">6 mics · 2 speakers tracked · <span class="t-accent">RTF 0.31</span> <span class="t-dim">(RK3229, 4×A7)</span></div>
         <div class="ln t-out">utterance: "set the timer for five minutes" → <span class="t-warn">{"timer": "5m"}</span></div>
         <div class="ln t-cmd"><span class="caret"></span></div>
       </div>
@@ -382,19 +382,19 @@ footer { margin-top: 110px; border-top: 1px solid var(--border); background: var
 
 <div class="stats">
   <div class="container stats-grid">
-    <div class="stat reveal"><b>15+</b><span>лет в инженерии</span></div>
-    <div class="stat reveal d1"><b>4</b><span>флагманские AI-системы</span></div>
-    <div class="stat reveal d2"><b>100%</b><span>ядро на Rust, без C-рантайма</span></div>
-    <div class="stat reveal d3"><b>GPU→A7</b><span>от дата-центра до embedded</span></div>
+    <div class="stat reveal"><b>15+</b><span>years in engineering</span></div>
+    <div class="stat reveal d1"><b>4</b><span>flagship AI systems</span></div>
+    <div class="stat reveal d2"><b>100%</b><span>Rust core, no C runtime</span></div>
+    <div class="stat reveal d3"><b>GPU→A7</b><span>from datacenter to embedded</span></div>
   </div>
 </div>
 
 <section class="block" id="projects">
   <div class="container">
     <div class="sec-head reveal">
-      <div class="sec-overline">портфолио</div>
-      <h2>Избранные проекты</h2>
-      <p class="sec-sub">Флагманские системы на стыке Rust и AI: DSP в реальном времени, вычисления на GPU, кодеки и трекинг — каждая проверена по золотым эталонам, а не «на глаз».</p>
+      <div class="sec-overline">portfolio</div>
+      <h2>Selected projects</h2>
+      <p class="sec-sub">Flagship systems where Rust meets AI: real-time DSP, GPU compute, codecs and tracking — each verified against golden references, not vibes.</p>
     </div>
 
     <div class="proj-grid">
@@ -403,17 +403,17 @@ footer { margin-top: 110px; border-top: 1px solid var(--border); background: var
           <div class="mono-tile">QT</div>
           <div>
             <h3>QTrack</h3>
-            <div class="card-tag">мультиобъектный трекинг, который следует кривой</div>
+            <div class="card-tag">multi-object tracking that follows the curve</div>
           </div>
         </div>
-        <p class="desc">MOT-движок с квадратичными траекториями для видео в реальном времени: линейные и квадратичные модели траекторий с глобальным венгерским назначением сохраняют идентичность объектов сквозь окклюзии и криволинейные пути.</p>
+        <p class="desc">Quadratic-trajectory MOT engine for real-time video: linear/quadratic path models with global Hungarian assignment keep object identities stable through occlusions and curved paths.</p>
         <ul>
-          <li><b>Квадратичные модели траекторий</b> + «призрачные» прогнозы сквозь окклюзии</li>
-          <li><b>Венгерское назначение (Мункрес)</b>, лёгкое ядро</li>
-          <li>Независим от детектора — любой поток bbox <b>(YOLO-демо включено)</b></li>
+          <li><b>Quadratic path models</b> + ghost prediction through occlusions</li>
+          <li><b>Hungarian (Munkres)</b> global assignment, lean core</li>
+          <li>Detector-agnostic — works with any bbox stream <b>(YOLO demo included)</b></li>
         </ul>
         <div class="chips">
-          <span class="chip">Rust</span><span class="chip">Компьютерное зрение</span><span class="chip">MOT</span><span class="chip">Венгерское назначение</span>
+          <span class="chip">Rust</span><span class="chip">Computer Vision</span><span class="chip">MOT</span><span class="chip">Hungarian Assignment</span>
         </div>
         <a class="card-link" href="https://github.com/andreytkachenko/qtrack" target="_blank" rel="noopener">github.com/andreytkachenko/qtrack <span class="arr">→</span></a>
       </article>
@@ -423,18 +423,18 @@ footer { margin-top: 110px; border-top: 1px solid var(--border); background: var
           <div class="mono-tile">VC</div>
           <div>
             <h3>VACC</h3>
-            <div class="card-tag">один видеодекодер, пять движков, ноль C</div>
+            <div class="card-tag">one video decoder, five engines, zero C</div>
           </div>
         </div>
-        <p class="desc">Стек видеокодеков на Rust со сменяемыми бэкендами — Vulkan Video, NVIDIA NVDEC, VAAPI и два CPU-декодера на чистом Rust (H.264 из edge264, HEVC из hevc.js) — с автоматическим фолбэком и побайтовой верификацией.</p>
+        <p class="desc">Rust video codec stack with interchangeable backends — Vulkan Video, NVIDIA NVDEC, VAAPI and two pure-Rust CPU decoders (H.264 from edge264, HEVC from hevc.js) — with automatic fallback and byte-exact verification.</p>
         <ul>
-          <li>Декодирует <b>H.264 · HEVC · VP9 · AV1</b> на GPU- и CPU-бэкендах</li>
-          <li><b>Кодирование H.264</b> через NVENC / Vulkan Video / VAAPI под одним фасадом</li>
-          <li>Пост-пайплайн: масштабирование + YUV→RGB на <b>NPP, Vulkan compute или Rust SIMD</b></li>
-          <li>Побайтовая валидация против FFmpeg (300 кадров на сэмпл)</li>
+          <li>Decodes <b>H.264 · HEVC · VP9 · AV1</b> across GPU and CPU backends</li>
+          <li><b>H.264 encode</b> via NVENC / Vulkan Video / VAAPI behind one facade</li>
+          <li>Post-decode pipeline: scale + YUV→RGB on <b>NPP, Vulkan compute or Rust SIMD</b></li>
+          <li>Byte-exact validation against FFmpeg (300 frames per sample)</li>
         </ul>
         <div class="chips">
-          <span class="chip">Rust</span><span class="chip">Видеокодеки</span><span class="chip">Vulkan</span><span class="chip">NVDEC</span><span class="chip">VAAPI</span><span class="chip">SIMD</span>
+          <span class="chip">Rust</span><span class="chip">Video Codecs</span><span class="chip">Vulkan</span><span class="chip">NVDEC</span><span class="chip">VAAPI</span><span class="chip">SIMD</span>
         </div>
         <a class="card-link" href="https://github.com/andreytkachenko/vacc" target="_blank" rel="noopener">github.com/andreytkachenko/vacc <span class="arr">→</span></a>
       </article>
@@ -444,20 +444,20 @@ footer { margin-top: 110px; border-top: 1px solid var(--border); background: var
           <div class="mono-tile">HS</div>
           <div>
             <h3>HHSR <span class="full">busr</span></h3>
-            <div class="card-tag">бастр-фото, пересобранное на GPU</div>
+            <div class="card-tag">burst photos, rebuilt on the GPU</div>
           </div>
         </div>
-        <p class="desc">Баттерс-суперразрешение с рук на Rust + wgpu: превращает зашумлённый RAW-бастр с рук в одно чистое фото с высоким динамическим диапазоном. Каждая пиксельная операция — WGSL compute-шейдер на Vulkan.</p>
+        <p class="desc">Handheld burst super-resolution in Rust + wgpu: turns a noisy handheld RAW burst into one clean, high-dynamic-range photo. Every pixel operation is a WGSL compute shader on Vulkan.</p>
         <ul>
-          <li><b>Чистый wgpu/Vulkan</b> — без CPU-путей для изображений, без CUDA, без native-Vulkan-крейтов</li>
-          <li>Режим <b>Wiener-слияния на FFT</b> (в стиле Burst-Photo) + классический MFSR-пайплайн</li>
-          <li>u16-текстуры RAW-бастра, батч-диспатчи на весь бастр</li>
-          <li>Золотые тесты на каждый под-шаг против <b>CPU-референса (rustfft)</b></li>
+          <li><b>Pure wgpu/Vulkan</b> — no CPU image paths, no CUDA, no native-Vulkan crates</li>
+          <li><b>FFT-based Wiener merge</b> mode (Burst-Photo style) + classical MFSR pipeline</li>
+          <li>u16 raw-burst textures, whole-burst batched dispatches</li>
+          <li>Golden-tested per sub-step against a <b>CPU reference (rustfft)</b></li>
         </ul>
         <div class="chips">
-          <span class="chip">Rust</span><span class="chip">wgpu</span><span class="chip">Vulkan</span><span class="chip">WGSL</span><span class="chip">FFT</span><span class="chip">Обработка изображений</span>
+          <span class="chip">Rust</span><span class="chip">wgpu</span><span class="chip">Vulkan</span><span class="chip">WGSL</span><span class="chip">FFT</span><span class="chip">Image Processing</span>
         </div>
-        <span class="card-link soon">исходники по запросу</span>
+        <span class="card-link soon">source available on request</span>
       </article>
 
       <article class="card reveal d3" style="--acc: var(--purple)">
@@ -465,18 +465,18 @@ footer { margin-top: 110px; border-top: 1px solid var(--border); background: var
           <div class="mono-tile">VS</div>
           <div>
             <h3>VOSS</h3>
-            <div class="card-tag">шесть микрофонов, ноль C: речь в намерения на чистом Rust</div>
+            <div class="card-tag">six mics, zero C: speech-to-intent in pure Rust</div>
           </div>
         </div>
-        <p class="desc">Пайплайн массива микрофонов в реальном времени: находит и отслеживает говорящих, разделяет их на чистые потоки и прогоняет каждый уттеранс через переработанную на чистом Rust ASR-цепочку (Vosk/Kaldi) и сопоставление слотов по грамматике.</p>
+        <p class="desc">Real-time microphone-array pipeline: finds and tracks speakers, separates them into clean streams, then runs a pure-Rust reimplementation of the Vosk/Kaldi ASR chain plus grammar slot matching on every utterance.</p>
         <ul>
-          <li>SRP-PHAT DOA → <b>многоцелевой трекинг по Калману</b> → MVDR-бим-форминг на трек</li>
-          <li><b>ASR на чистом Rust</b>: nnet3-цепочка, HCLG/WFST-декод, i-vector — без libvosk, без C++</li>
-          <li>SGL-грамматики → взвешенный FST → <b>JSON-слоты</b> (голосовой калькулятор)</li>
-          <li>~<b>3× запаса реального времени</b> на RK3229 (4× Cortex-A7 @ 1.2 GHz, NEON)</li>
+          <li>SRP-PHAT DOA → <b>Kalman multi-target tracking</b> → per-track MVDR beamforming</li>
+          <li><b>Pure-Rust ASR</b>: nnet3 chain, HCLG/WFST decode, i-vector — no libvosk, no C++</li>
+          <li>SGL speech grammars → weighted FST → <b>JSON slots</b> (voice calculator)</li>
+          <li>~<b>3× real-time headroom</b> on RK3229 (4× Cortex-A7 @ 1.2 GHz, NEON)</li>
         </ul>
         <div class="chips">
-          <span class="chip">Rust</span><span class="chip">DSP</span><span class="chip">Бим-форминг</span><span class="chip">ASR</span><span class="chip">WFST</span><span class="chip">Embedded</span>
+          <span class="chip">Rust</span><span class="chip">DSP</span><span class="chip">Beamforming</span><span class="chip">ASR</span><span class="chip">WFST</span><span class="chip">Embedded</span>
         </div>
         <a class="card-link" href="https://github.com/andreytkachenko/voss" target="_blank" rel="noopener">github.com/andreytkachenko/voss <span class="arr">→</span></a>
       </article>
@@ -487,39 +487,39 @@ footer { margin-top: 110px; border-top: 1px solid var(--border); background: var
 <section class="block" id="about">
   <div class="container">
     <div class="sec-head reveal">
-      <div class="sec-overline">обо мне</div>
-      <h2>Кто стоит за AIDev</h2>
+      <div class="sec-overline">about</div>
+      <h2>Who is behind AIDev</h2>
     </div>
     <div class="about-grid">
       <div class="about-photo reveal">
-        <img src="/uploads/me.jpg" alt="Андрей Ткаченко" width="560" height="660" loading="lazy">
+        <img src="/uploads/me.jpg" alt="Andrey Tkachenko" width="560" height="660" loading="lazy">
       </div>
       <div class="reveal d1">
-        <div class="about-name">Андрей Ткаченко</div>
-        <div class="about-role">AI-инжиниринг · Rust · Мытищи, Россия</div>
+        <div class="about-name">Andrey Tkachenko</div>
+        <div class="about-role">AI engineering · Rust · Mytishchi, Russia</div>
         <p class="about-bio">
-          Более 15 лет в инженерии, последние годы — в <b>AI-системах, где весь стек
-          живёт на Rust</b>: видеомониторинг дорожной обстановки, распознавание речи,
-          векторный поиск и GPU-пайплайны обработки изображений.
+          15+ years of engineering, the last several focused on <b>AI systems where the
+          whole stack lives in Rust</b> — video analytics for road surveillance,
+          speech recognition, vector search, and GPU image pipelines.
         </p>
         <p class="about-bio">
-          Единый принцип во всех проектах: <b>проверять всё</b> — золотые данные
-          против эталонных реализаций, побайтовые проверки кодеков, steady state
-          без аллокаций на embedded-таргетах.
+          The unifying rule across projects: <b>verify everything</b> — golden data
+          against reference implementations, byte-exact codec checks, allocation-free
+          steady state on embedded targets.
         </p>
         <div class="chips" style="margin-top: 6px">
-          <span class="chip">Rust</span><span class="chip">Python</span><span class="chip">Компьютерное зрение</span>
+          <span class="chip">Rust</span><span class="chip">Python</span><span class="chip">Computer Vision</span>
           <span class="chip">NLP / ASR</span><span class="chip">Vulkan / wgpu</span>
           <span class="chip">DSP</span><span class="chip">PostgreSQL</span><span class="chip">Kubernetes</span>
         </div>
         <div class="about-links">
           <a class="ghost-link" href="/cv">
             <svg viewBox="0 0 16 16"><path d="M3.75 1.5a.25.25 0 0 0-.25.25v12c0 .14.11.25.25.25h8.5a.25.25 0 0 0 .25-.25V5.5a.25.25 0 0 0-.174-.238l-2.5-1a.25.25 0 0 0-.152 0L3.75 1.5Zm7.5 1.5-1.666-.666a.75.75 0 0 0-.566 0L2 4.925V13.5h9.25V5.75Z"/></svg>
-            Полное резюме
+            Read full CV
           </a>
           <a class="ghost-link" href="/uploads/cv.pdf" download>
             <svg viewBox="0 0 16 16"><path d="M.75 14.25v-2.5a.75.75 0 0 1 .75-.75h13.5a.75.75 0 0 1 .75.75v2.5a.75.75 0 0 1-.75.75H1.5a.75.75 0 0 1-.75-.75ZM1.5 12.75h13V14h-13v-1.25ZM8 9.5 3.75 5.25h2.5V1.25h3.5v4h2.5L8 9.5Z"/></svg>
-            Скачать резюме (PDF)
+            Download CV (PDF)
           </a>
           <a class="ghost-link" href="mailto:andrey@aidev.ru">
             <svg viewBox="0 0 16 16"><path d="M0 3.75C0 2.784.784 2 1.75 2h12.5c.966 0 1.75.784 1.75 1.75v8.5A1.75 1.75 0 0 1 14.25 14H1.75A1.75 1.75 0 0 1 0 12.25Zm1.75-.25a.25.25 0 0 0-.25.25v.54l6.25 3.28 6.25-3.28V3.75a.25.25 0 0 0-.25-.25Zm13 .953-6.166 3.23a.75.75 0 0 1-.668 0L2 4.453V12.25c0 .138.112.25.25.25h12.5a.25.25 0 0 0 .25-.25Z"/></svg>
@@ -537,9 +537,9 @@ footer { margin-top: 110px; border-top: 1px solid var(--border); background: var
 
 <footer>
   <div class="container foot">
-    <span>© <span id="year">2026</span> AIDev · Андрей Ткаченко</span>
-    <span class="foot-mono">сделано вручную, без фреймворков — как и весь код</span>
-    <span><a href="#top">наверх ↑</a></span>
+    <span>© <span id="year">2026</span> AIDev · Andrey Tkachenko</span>
+    <span class="foot-mono">designed &amp; built by hand — no framework, just like the code</span>
+    <span><a href="#top">back to top ↑</a></span>
   </div>
 </footer>
 
