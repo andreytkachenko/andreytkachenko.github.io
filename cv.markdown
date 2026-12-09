@@ -5,6 +5,8 @@ date: 2023-11-14 17:20:00 +04:00
 
 # Общие сведения
 
+[Скачать резюме в формате PDF](/uploads/cv.pdf)
+
 <img title="Me" src="/uploads/me.jpg" width="250" align="right"/>
 
 ### Ткаченко Андрей Александрович

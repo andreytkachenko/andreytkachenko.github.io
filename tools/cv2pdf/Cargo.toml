@@ -1,0 +1,13 @@
+[package]
+name = "cv2pdf"
+version = "0.1.0"
+edition = "2021"
+description = "Build the site's CV page as a polished A4 PDF from its markdown source"
+
+[dependencies]
+# `html` (default) drives the markdown -> HTML -> PDF pipeline; `jpeg` enables
+# embedding the <img> photo.
+printpdf = { version = "0.13", features = ["jpeg"] }
+
+[profile.release]
+lto = "thin"
