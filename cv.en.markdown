@@ -137,7 +137,7 @@ late reverberation suppression → ASR (pure-Rust nnet3 chain, HCLG/WFST, i-vect
 on 4× Cortex-A7 @ 1.2 GHz (RK3229, NEON).
 <https://github.com/andreytkachenko/voss>
 
-#### HHSR (busr) — burst super-resolution in Rust + wgpu
+#### HHSR — burst super-resolution in Rust + wgpu
 GPU rewrite of Handheld Multi-Frame Super-Resolution: all pixel operations are
 WGSL compute shaders on Vulkan, FFT-based merge mode (Burst Photo style), u16 textures
 for RAW bursts, golden tests of every stage against a CPU reference (rustfft).

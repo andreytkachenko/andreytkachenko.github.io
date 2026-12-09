@@ -137,7 +137,7 @@ Real-time цепочка: DOA (SRP-PHAT) → Kalman-трекинг источн�
 на 4× Cortex-A7 @ 1.2 GHz (RK3229, NEON).
 <https://github.com/andreytkachenko/voss>
 
-#### HHSR (busr) — burst super-resolution на Rust + wgpu
+#### HHSR — burst super-resolution на Rust + wgpu
 GPU-переписывание Handheld Multi-Frame Super-Resolution: все операции над пикселями —
 WGSL compute-шейдеры на Vulkan, FFT-based merge mode (в стиле Burst Photo), u16-текстуры
 для RAW-бурстов, golden-тесты каждого этапа против CPU-референса (rustfft).
