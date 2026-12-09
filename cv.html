@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV — А. Ткаченко · AIDev</title>
+<meta name="description" content="CV: Andrey Tkachenko — AI engineering, Rust, computer vision, speech recognition.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0e13'/%3E%3Cpath d='M20 48 L32 14 L44 48 M26 37 H38' stroke='%234da3ff' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root {
+  --bg: #0b0e13; --bg2: #0f131b; --card: #121722; --card2: #161d2b;
+  --border: #232c3d; --border2: #31405c;
+  --text: #e6ebf4; --muted: #97a1b5; --dim: #5d6778;
+  --blue: #4da3ff; --teal: #67e0c3; --amber: #f0a860; --purple: #b48cff;
+  --mono: ui-monospace, "SF Mono", "Cascadia Code", "JetBrains Mono", Menlo, Consolas, monospace;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg); color: var(--text);
+  font-family: var(--sans); font-size: 16px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: rgba(77, 163, 255, .35); }
+a { color: var(--blue); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.nav {
+  position: sticky; top: 0; z-index: 50;
+  backdrop-filter: blur(14px);
+  background: rgba(11, 14, 19, .85);
+  border-bottom: 1px solid var(--border);
+}
+.nav-inner { max-width: 860px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; height: 60px; }
+.logo { display: flex; align-items: center; gap: 10px; font-family: var(--mono); font-weight: 700; font-size: 16px; color: var(--text); }
+.logo:hover { text-decoration: none; }
+.logo-mark {
+  width: 28px; height: 28px; border-radius: 8px;
+  background: linear-gradient(135deg, #14243d, #0e2a28);
+  border: 1px solid var(--border2);
+  display: grid; place-items: center; font-size: 13px; color: var(--blue);
+}
+.nav-links { display: flex; gap: 22px; }
+.nav-links a { color: var(--muted); font-size: 14px; font-weight: 500; }
+.nav-links a:hover { color: var(--text); text-decoration: none; }
+.nav-links a.on { color: var(--text); }
+main { max-width: 860px; margin: 0 auto; padding: 48px 24px 90px; }
+.md h1 { font-size: 30px; letter-spacing: -.6px; margin: 44px 0 18px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
+.md h1:first-child { margin-top: 0; }
+.md h1 { color: var(--text); }
+.md h4 { font-size: 17px; margin: 30px 0 10px; color: var(--teal); font-weight: 700; }
+.md p { margin: 12px 0; color: var(--muted); }
+.md p b, .md li b { color: var(--text); font-weight: 600; }
+.md ul { margin: 12px 0 12px 22px; }
+.md li { margin: 6px 0; color: var(--muted); }
+.md img { border-radius: 14px; border: 1px solid var(--border2); margin: 8px 0 8px 18px; max-width: 250px; box-shadow: 0 14px 40px rgba(0,0,0,.4); }
+.md code { font-family: var(--mono); font-size: .88em; background: var(--card); border: 1px solid var(--border); border-radius: 5px; padding: 1.5px 6px; }
+.md strong { color: var(--text); }
+footer { border-top: 1px solid var(--border); background: var(--bg2); }
+.foot { max-width: 860px; margin: 0 auto; padding: 26px 24px; display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; color: var(--dim); font-size: 13px; }
+.foot a { color: var(--muted); }
+.foot a:hover { color: var(--text); }
+.foot-mono { font-family: var(--mono); font-size: 12px; }
+@media (max-width: 600px) { .md img { margin-left: 0; } }
+</style>
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="logo" href="/"><span class="logo-mark">A</span>AIDev</a>
+    <div class="nav-links">
+      <a href="/">Main</a>
+      <a href="/cv" class="on">CV</a>
+      <a href="https://github.com/andreytkachenko" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</nav>
+<main class="md">
+<h1>Общие сведения</h1>
+<p><a href="/uploads/cv.pdf" download style="display:inline-block;padding:8px 18px;background:#173a5e;color:#fff;text-decoration:none;border-radius:6px;font-weight:bold">&#11015; Скачать CV в формате PDF</a></p>
+<p><img title="Me" src="/uploads/me.jpg" width="250" align="right"/></p>
+<h3>Ткаченко Андрей Александрович</h3>
+<ul>
+<li><strong>Дата рождения:</strong> 12.12.1988 (38 лет)</li>
+<li><strong>Телефон для связи:</strong> +7 987 317 99 92</li>
+<li><strong>Email:</strong> andrey@aidev.ru</li>
+<li><strong>Место проживания:</strong> г. Мытищи, Российская Федерация</li>
+<li><strong>Общий стаж в разработке:</strong> более 15 лет</li>
+<li><strong>Github:</strong> https://github.com/andreytkachenko/</li>
+<li><strong>Образование:</strong> высшее, специалитет</li>
+<li><strong>Иностранные языки:</strong> Английский - Upper-Intermediate</li>
+</ul>
+<h1>Образование</h1>
+<p><strong>Саратовский Государственный Технический Университет им. Ю.А. Гагарина</strong></p>
+<p>Факультет Электронной Техники и Приборостроения</p>
+<p>Специальность: Управление и информатика в технических системах</p>
+<p>2007-2012гг.</p>
+<h1>Ключевые навыки</h1>
+<ul>
+<li>Rust, Python, Rescript, PostgreSQL, NLP, Computer Vision, Onnx, Speech Recognition, Kubernetes, WebAssembly, Git, Linux </li>
+</ul>
+<h1>Исследования и разработки</h1>
+<h4>Исследование в области трекинга объектов</h4>
+<p>Исследование проводилось в ходе разработки системы детектирования ДТП 
+с камер наружного наблюдения в рамках сотрудничества с компанией http://satellite-soft.ru . 
+Изначально использовался переписанный мною <a href="https://arxiv.org/abs/1703.07402">deep-sort</a> на 
+Rust (код доступен по <a href="https://github.com/andreytkachenko/deep-sort">https://github.com/andreytkachenko/deep-sort</a>), затем был разработан 
+улучшенный подход в предсказании учитывающий движение автомобилей по 
+кривой (квадратичной параболе) - <a href="https://github.com/andreytkachenko/qtrack">qtrack</a>. </p>
+<p>Проект завершен.</p>
+<h4>Исследование - дообучение языковой модели (LM) для системы разпознавания речи на базе VOSK</h4>
+<p>В рамках проекта (по заказу RingDNA) был разработан многопоточный сервер транскрипции телефонной речи 
+в текст (STT) на языке Rust: речь нарезается по паузам с помощью библиотеки <a href="https://github.com/dpirch/libfvad">VAD</a>, 
+отрезки подаются на вход <a href="https://github.com/alphacep/vosk-api">VOSK</a>, также разработаны биндинги к библиотекам. 
+Дообучена языковая модель по предоставленному датасету; была также предпринята попытка дообучения акустической модели. </p>
+<p>Проект завершен.</p>
+<h4>Исследование в области применения технологий constraint programming в анализе текста</h4>
+<p>К сожалению, исследования были начаты в рамках стартапа, который не смог состояться. 
+Но были проведены весьма интересные изыскания. Был выбран открытый проект и базовой 
+фунциональностью <a href="https://github.com/andreytkachenko/puzzle-solver">puzzle-solver</a> и доработана 
+поддежка <a href="https://gitlab.com/bit-refined/ranges/">диапазонных чисел</a>, а также начата 
+разработка по адаптации данного решателя к дереву <a href="https://en.wikipedia.org/wiki/Finite-state_transducer">FST</a> которое было сгенерированно 
+по списку из команд для голосового помощника. </p>
+<p>Проект не завершен.</p>
+<h4>Исследование - разработка стекового процессора на языке verilog</h4>
+<p>В рамках курсовой в университете был разработан процессор с минимальным набором инструкций <a href="https://en.wikipedia.org/wiki/Forth_(programming_language)">Forth</a>. 
+А также компилятор с языка <a href="https://en.wikipedia.org/wiki/Forth_(programming_language)">Forth</a>. </p>
+<p>Исходный код планирую опубликовать, пока не доступен.</p>
+<h4>Исследование - разработка системы подавления фонового шума с массива микрофонов</h4>
+<p>Подавление шума при распознавании команды для голосового помощника методом выбора направления источника (<a href="https://en.wikipedia.org/wiki/Direction_of_arrival">DOA</a>) 
+и подавления сигналов пришедших из других направлений (с помощью <a href="https://en.wikipedia.org/wiki/Non-negative_matrix_factorization">NMF</a> и 
+<a href="https://en.wikipedia.org/wiki/Sparse_dictionary_learning">Dictionary Learning</a>). </p>
+<p>Исходный код опубликован в составе проекта <a href="https://github.com/andreytkachenko/voss">voss</a> — 
+real-time обработка 6-микрофонного массива (DOA, трекинг источников, beamforming, подавление 
+поздней реверберации) и полностью Rust-реализация ASR.</p>
+<h4>Исследование - эффективное использование алгоритмом кешей процессора</h4>
+<p>Целью данной работы было исследовать техники оптимизации и проблемы возникающие при оптимизации работы с памятью сложных алгоритмов. 
+В качестве алгоритма был выбран алгоритм матричного умножения. </p>
+<p>Результат - <a href="https://github.com/andreytkachenko/gemm">gemm</a></p>
+<h4>Исследование алгоритмов лежащих в основе технологий нейросетей</h4>
+<p>Целью данной работы было детально исследовать работу различных типов слоев 
+нейросетей (свертка, pooling, batch normalization etc.) и их обучение, а также различные типы оптимизаторов.</p>
+<p>Результат - <a href="https://github.com/andreytkachenko/yarnn">yarnn</a></p>
+<h4>Исследование - возможность создания иерархической структуры Sparce Coding</h4>
+<p>Собственная исследовательская работа. Цель - создание алгоритмов разпознавание объектов 
+на изображении (стереопаре) с высокой точность без 'черного ящика' в виде нейронной сети. 
+Была проделана огромная исследовательская работа, в качестве начальной точки отсчета был взят 
+алгоритм <a href="https://en.wikipedia.org/wiki/Sparse_dictionary_learning">Dictionary Learning</a> и были попытки каскадировать его (аналог слоев с нейросети), 
+потом была реализация идеи добавления инвариантности к трансформациям (масштаб, поворот), 
+а также сделан динамический размер словаря и индексированный поиск по нему, потом изменен принцип 
+обучения (хотя базовый принцип <a href="https://en.wikipedia.org/wiki/Matching_pursuit">OMP</a> остался прежним, 
+только отпала в небходимости в <a href="https://en.wikipedia.org/wiki/Singular_value_decomposition">SVD</a> так как элементы словаря были ортогональны 
+по природе - это <a href="https://ru.wikipedia.org/wiki/%D0%9A%D0%B2%D0%B0%D1%82%D0%B5%D1%80%D0%BD%D0%B8%D0%BE%D0%BD">кватернионы</a> и их факторизация сильно упростилась). </p>
+<p>Наработки в рамках данного исследования не публиковал и не планирую.</p>
+<h4>Индексированный поиск по изображениям и сематический поиск по тексту</h4>
+<p>Использование векторных БД типа <a href="https://milvus.io/">Milvus</a> и <a href="https://qdrant.tech/">QDrant</a>. 
+Развитие <a href="https://github.com/milvus-io/milvus-sdk-rust">SDK</a> для <a href="https://milvus.io/">Milvus</a>. 
+Разработка UI на языке <a href="https://rescript-lang.org/">ReScript</a> + React.</p>
+<h4>Системная шина высокоэффективного обмена сообщениями</h4>
+<p>как между компонентами в рамках одной программы так и между приложениями с помощью Redis, RabbitMQ, Kafka или TCP(QUIC). 
+Библиотека используется на нескольких проектах и эффективно организует большое количество очередей и асинхронных задач. </p>
+<p>Код проекта - <a href="https://git.aidev.ru/andrey/messagebus">MessageBus</a>, публичное демо - <a href="https://github.com/andreytkachenko/messagebus-demo">https://github.com/andreytkachenko/messagebus-demo</a></p>
+<h4>Система детектирования ДТП по камерам наружного наблюдения за дорожной обстановкой</h4>
+<p>Сервер, обрабатывающий много потоков видео (RTSP), поиск объектов на кадрах, 
+трекинг объектов, детекторы различных событий/ситуаций, хранилище с функцией ротации, связь с внешней системой принятия решения.</p>
+<h1>Проекты</h1>
+<h4>QTrack — трекинг объектов с квадратичными траекториями</h4>
+<p>Многоцелевой трекер на Rust: линейные/квадратичные модели траекторий + венгерское назначение,
+стабильные идентификаторы через окклюзии, не зависит от конкретного детектора.
+<a href="https://github.com/andreytkachenko/qtrack">https://github.com/andreytkachenko/qtrack</a></p>
+<h4>VACC — видео-кодеки на Rust без C</h4>
+<p>Воркспейс декодирования/кодирования видео с пятью заменяемыми бэкендами: Vulkan Video,
+NVIDIA NVDEC (cuvid), VAAPI, плюс два чисто-Rust CPU-декодера (H.264 - порт ядра edge264,
+H.265 - порт ядер hevc.js). Декодирование H.264/HEVC/VP9/AV1, кодирование H.264,
+авто-фолбэк между бэкендами, byte-exact валидация против FFmpeg.
+<a href="https://github.com/andreytkachenko/vacc">https://github.com/andreytkachenko/vacc</a></p>
+<h4>VOSS — speech-to-intent на 6-микрофонном массиве, полностью на Rust</h4>
+<p>Real-time цепочка: DOA (SRP-PHAT) → Kalman-трекинг источников → MVDR-beamforming →
+подавление поздней реверберации → ASR (чисто-Rust реализация nnet3 chain, HCLG/WFST, i-vector)
+→ SGL-грамматики со слот-маппингом (голосовой калькулятор). Real-time с запасом ~3x
+на 4× Cortex-A7 @ 1.2 GHz (RK3229, NEON).
+<a href="https://github.com/andreytkachenko/voss">https://github.com/andreytkachenko/voss</a></p>
+<h4>HHSR (busr) — burst super-resolution на Rust + wgpu</h4>
+<p>GPU-переписывание Handheld Multi-Frame Super-Resolution: все операции над пикселями —
+WGSL compute-шейдеры на Vulkan, FFT-based merge mode (в стиле Burst Photo), u16-текстуры
+для RAW-бурстов, golden-тесты каждого этапа против CPU-референса (rustfft).
+Исходный код пока не публикуется.</p>
+<h4>Другие открытые проекты</h4>
+<ul>
+<li><a href="https://github.com/andreytkachenko/Similari">Similari</a> — фреймворк для высокопроизводительных real-time multi-object трекеров</li>
+<li><a href="https://github.com/andreytkachenko/deep-sort">deep-sort</a> — DeepSORT алгоритм на Rust</li>
+<li><a href="https://github.com/andreytkachenko/hnsw">hnsw</a> — векторный индекс HNSW</li>
+<li><a href="https://github.com/andreytkachenko/gemm">gemm</a> — матричное умножение с учетом кешей процессора</li>
+<li><a href="https://github.com/andreytkachenko/yarnn">yarnn</a> — исследовательский нейросетевой фреймворк</li>
+<li><a href="https://github.com/andreytkachenko/puzzle-solver">puzzle-solver</a> — constraint-решатель</li>
+<li><a href="https://github.com/andreytkachenko/cros-libva">cros-libva</a>, <a href="https://github.com/andreytkachenko/libde265-rust">libde265-rust</a>, <a href="https://github.com/andreytkachenko/openh264-rs">openh264-rs</a> — Rust-биндинги видео-кодеков (VAAPI, OpenHEVC, OpenH264)</li>
+<li><a href="https://github.com/andreytkachenko/rawloader">rawloader</a> — извлечение RAW-данных и метаданных из фотокамер</li>
+<li><a href="https://github.com/andreytkachenko/wavy">wavy</a> — асинхронная запись/воспроизведение аудио</li>
+<li><a href="https://github.com/andreytkachenko/viuer">viuer</a> — отображение изображений в терминале</li>
+<li><a href="https://github.com/andreytkachenko/milvus-sdk-rust">milvus-sdk-rust</a> — Rust SDK для Milvus</li>
+</ul>
+<h1>Опыт работы</h1>
+<h4>Ведущий разработчик</h4>
+<ul>
+<li>Октябрь 2022 — по настоящее время (более 2 лет)</li>
+<li>Россия, <a href="https://kryptonite.ru/">НПК "Криптонит"</a> - 
+Проектирование и разработка системы видеоаналитики на Rust. 
+Система обработки видеопотока online/offline. Детектирование объектов и событий.</li>
+</ul>
+<h4>Архитектор ПО</h4>
+<ul>
+<li>Ноябрь 2018 — Октябрь 2022 (3 года 11 месяцев)</li>
+<li>США, <a href="https://www.shakacode.com">ShakaCode LLC</a> - 
+Проектирование и разработка высоконагруженных систем с большим количеством данных на Rust. 
+Системы поиска и индексирования. Поиск дублирующихся данных. 
+Нейросетевые технологии комьпютерного зрения и NLP.</li>
+</ul>
+<h4>Инженер-программист</h4>
+<ul>
+<li>Декабрь 2015 — Сентябрь 2018 (2 года 10 месяцев)</li>
+<li>США, <a href="http://www.timelinepi.com">TimelinePI Ltd.</a> - 
+разработка существующего продукта (nodejs, postgres sql, AngularJS), разработка 
+алгоритмов анализа событийно-временных данных на основе нейронных сетей.</li>
+</ul>
+<h4>Инженер-программист</h4>
+<ul>
+<li>Июнь 2015 — Октябрь 2015 (5 месяцев)</li>
+<li>Ирландия, <a href="https://tapastreet.com">Tapastreet Ltd.</a> - 
+Разработка системы анализа облака хеш тегов из соц. сетей (выделение событий)</li>
+</ul>
+<h4>UI Инженер</h4>
+<ul>
+<li>Август 2014 — Июнь 2015 (11 месяцев)</li>
+<li>Саратов, <a href="https://www.griddynamics.com">ООО "Грид Динамикс"</a> - 
+Разработка и поддержка проектов на AngularJS для платформы https://www.ringcentral.com/</li>
+</ul>
+<h4>Старший инженер программист</h4>
+<ul>
+<li>Март 2011 — Август 2014 (3 года 6 месяцев)</li>
+<li>Саратов, <a href="https://www.opensoftdev.ru">ООО "Опен Софт"</a> - 
+Информационные технологии, системная интеграция, автоматизации технологических и бизнес-процессов предприятия, ИТ-консалтинг
+Разработка и поддержка сайта http://overnightprints.com</li>
+</ul>
+<h4>Web-разработчик</h4>
+<ul>
+<li>Июнь 2008 — Сентябрь 2010 (2 года 4 месяца)</li>
+<li>Саратов, <a href="http://itaccent.ru">ООО "АйТи Акцент"</a> - 
+Информационные технологии, системная интеграция, разработка программного обеспечения.
+Разработка сайтов на PHP и JavaScript.</li>
+</ul>
+<h1>Участие в публичных проектах</h1>
+<ul>
+<li><a href="https://github.com/helix-editor/helix">Helix</a> - https://github.com/helix-editor/helix/pulls?q=author%3Aandreytkachenko</li>
+<li><a href="https://github.com/milvus-io/milvus-sdk-rust">MilvusSDK</a> - https://github.com/milvus-io/milvus-sdk-rust/pulls?q=author%3Aandreytkachenko</li>
+</ul>
+<h1>Хобби</h1>
+<p>Сноубординг, Кайтсерфинг, Кайтбординг, Велопоходы, Конные походы, Скалолазание</p>
+</main>
+<footer>
+  <div class="foot">
+    <span>© 2026 AIDev · Andrey Tkachenko</span>
+    <span class="foot-mono">cv · last updated 2026-12</span>
+    <span><a href="/">← back to main</a></span>
+  </div>
+</footer>
+</body>
+</html>
