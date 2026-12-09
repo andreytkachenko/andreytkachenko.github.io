@@ -5,7 +5,7 @@ date: 2023-11-14 17:20:00 +04:00
 
 # Общие сведения
 
-[Скачать резюме в формате PDF](/uploads/cv.pdf)
+<p><a href="/uploads/cv.pdf" download style="display:inline-block;padding:8px 18px;background:#173a5e;color:#fff;text-decoration:none;border-radius:6px;font-weight:bold">&#11015; Скачать CV в формате PDF</a></p>
 
 <img title="Me" src="/uploads/me.jpg" width="250" align="right"/>
 

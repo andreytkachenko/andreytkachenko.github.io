@@ -182,6 +182,7 @@ fn markdown_to_html(md: &str, root: &Path, images: &mut BTreeMap<String, Base64O
     let mut in_comment = false;
     let mut in_front = false;
     let mut seen_content = false;
+    let mut html_skip = 0usize;
     let mut para: Vec<String> = Vec::new();
 
     let flush_para = |out: &mut String, para: &mut Vec<String>| {
@@ -252,15 +253,25 @@ fn markdown_to_html(md: &str, root: &Path, images: &mut BTreeMap<String, Base64O
             continue;
         }
 
-        // A line that is only a link to a .pdf file is the "download this PDF"
-        // button of the web page: skip it in the PDF itself.
+        // A line that is only a link to a .pdf file (markdown or HTML) is the
+        // "download this PDF" button of the web page: skip it in the PDF itself.
+        if is_pdf_download_line(line.trim()) {
+            continue;
+        }
+
+        // Multi-line HTML block (e.g. a styled button split across source lines):
+        // skip the whole block — the line-based parser cannot render it anyway.
+        if html_skip > 0 {
+            html_skip = html_skip.saturating_sub(line.matches('>').count());
+            continue;
+        }
         let trimmed = line.trim();
-        if trimmed.starts_with('[') && trimmed.ends_with(')') {
-            if let Some(open) = trimmed.find("](") {
-                let url = &trimmed[open + 2..trimmed.len() - 1];
-                if url.ends_with(".pdf") {
-                    continue;
-                }
+        if trimmed.starts_with('<') {
+            let opens = trimmed.matches('<').count();
+            let closes = trimmed.matches('>').count();
+            if closes < opens {
+                html_skip = opens - closes;
+                continue;
             }
         }
 
@@ -511,6 +522,30 @@ fn collect_links(md: &str) -> Vec<(String, String)> {
         }
     }
     links
+}
+
+/// True for a short line whose only link points to a .pdf file.
+fn is_pdf_download_line(s: &str) -> bool {
+    if s.len() > 300 {
+        return false;
+    }
+    if s.starts_with('[') && s.ends_with(')') {
+        if let Some(open) = s.find("](") {
+            let url = &s[open + 2..s.len() - 1];
+            if url.ends_with(".pdf") {
+                return true;
+            }
+        }
+    }
+    if let Some(h) = s.find("href=") {
+        let rest = s[h + 5..].trim_start_matches('"').trim_start_matches('\'');
+        if let Some(end) = rest.find(|c| c == '"' || c == '\'') {
+            if rest[..end].ends_with(".pdf") {
+                return true;
+            }
+        }
+    }
+    false
 }
 
 /// Lines of the document body: the YAML front matter block is removed.
