@@ -99,7 +99,10 @@ fn main() {
     add_link_annotations(&mut pdf, &links);
 
     let now = printpdf::DateTime::now();
-    pdf.metadata.info.document_title = "Ткаченко Андрей Александрович — CV".into();
+    let name = md.lines()
+        .find_map(|l| l.strip_prefix("### ").map(|s| s.trim().to_string()))
+        .unwrap_or_else(|| "CV".into());
+    pdf.metadata.info.document_title = format!("{name} — CV");
     pdf.metadata.info.author = "Andrey Tkachenko".into();
     pdf.metadata.info.creator = "cv2pdf".into();
     pdf.metadata.info.creation_date = now;
