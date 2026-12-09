@@ -25,26 +25,37 @@ body {
 ::selection { background: rgba(77, 163, 255, .35); }
 a { color: var(--blue); text-decoration: none; }
 a:hover { text-decoration: underline; }
+.container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
 .nav {
-  position: sticky; top: 0; z-index: 50;
+  position: fixed; inset: 0 0 auto 0; z-index: 50;
   backdrop-filter: blur(14px);
-  background: rgba(11, 14, 19, .85);
-  border-bottom: 1px solid var(--border);
+  background: rgba(11, 14, 19, .72);
+  border-bottom: 1px solid transparent;
+  transition: border-color .25s, background .25s;
 }
-.nav-inner { max-width: 860px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; height: 60px; }
-.logo { display: flex; align-items: center; gap: 10px; font-family: var(--mono); font-weight: 700; font-size: 16px; color: var(--text); }
+.nav.scrolled { border-bottom-color: var(--border); background: rgba(11, 14, 19, .9); }
+.nav-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.logo { display: flex; align-items: center; gap: 10px; font-family: var(--mono); font-weight: 700; font-size: 17px; color: var(--text); letter-spacing: .3px; }
 .logo:hover { text-decoration: none; }
 .logo-mark {
-  width: 28px; height: 28px; border-radius: 8px;
+  width: 30px; height: 30px; border-radius: 8px;
   background: linear-gradient(135deg, #14243d, #0e2a28);
   border: 1px solid var(--border2);
-  display: grid; place-items: center; font-size: 13px; color: var(--blue);
+  display: grid; place-items: center; font-size: 14px; color: var(--blue);
 }
-.nav-links { display: flex; gap: 22px; }
-.nav-links a { color: var(--muted); font-size: 14px; font-weight: 500; }
+.nav-links { display: flex; align-items: center; gap: 26px; }
+.nav-links a { color: var(--muted); font-size: 14.5px; font-weight: 500; }
 .nav-links a:hover { color: var(--text); text-decoration: none; }
 .nav-links a.on { color: var(--text); }
-main { max-width: 860px; margin: 0 auto; padding: 48px 24px 90px; }
+.nav-gh {
+  display: inline-flex; align-items: center; gap: 7px;
+  border: 1px solid var(--border2); border-radius: 8px;
+  padding: 6px 12px; font-size: 13.5px !important; color: var(--text) !important;
+  transition: border-color .2s, background .2s;
+}
+.nav-gh:hover { background: var(--card2); border-color: var(--blue); }
+.nav-gh svg { width: 15px; height: 15px; fill: currentColor; }
+main { max-width: 860px; margin: 0 auto; padding: 112px 24px 90px; }
 .md h1 { font-size: 30px; letter-spacing: -.6px; margin: 44px 0 18px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
 .md h1:first-child { margin-top: 0; }
 .md h1 { color: var(--text); }
@@ -65,13 +76,16 @@ footer { border-top: 1px solid var(--border); background: var(--bg2); }
 </style>
 </head>
 <body>
-<nav class="nav">
-  <div class="nav-inner">
+<nav class="nav" id="nav">
+  <div class="container nav-inner">
     <a class="logo" href="/"><span class="logo-mark">A</span>AIDev</a>
     <div class="nav-links">
       <a href="/">Главная</a>
       <a href="/cv" class="on">Резюме</a>
-      <a href="https://github.com/andreytkachenko" target="_blank" rel="noopener">GitHub</a>
+      <a class="nav-gh" href="https://github.com/andreytkachenko" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        GitHub
+      </a>
     </div>
   </div>
 </nav>
@@ -263,5 +277,9 @@ WGSL compute-шейдеры на Vulkan, FFT-based merge mode (в стиле Bur
     <span><a href="/">← на главную</a></span>
   </div>
 </footer>
+<script>
+var nav = document.getElementById('nav');
+addEventListener('scroll', function () { nav.classList.toggle('scrolled', scrollY > 8); }, { passive: true });
+</script>
 </body>
 </html>
