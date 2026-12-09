@@ -8,10 +8,10 @@ date: 2023-11-14 17:20:00 +04:00
 <img title="Me" src="/uploads/me.jpg" width="250" align="right"/>
 
 ### Ткаченко Андрей Александрович
-- **Дата рождения:** 12.12.1988 (35 года)
+- **Дата рождения:** 12.12.1988 (38 лет)
 - **Телефон для связи:** +7 987 317 99 92
 - **Email:** andrey@aidev.ru
-- **Место проживания:** г. Саратов, Российская Федерация
+- **Место проживания:** г. Мытищи, Российская Федерация
 - **Общий стаж в разработке:** более 15 лет
 - **Github:** https://github.com/andreytkachenko/
 - **Образование:** высшее, специалитет
@@ -35,23 +35,24 @@ date: 2023-11-14 17:20:00 +04:00
 Исследование проводилось в ходе разработки системы детектирования ДТП 
 с камер наружного наблюдения в рамках сотрудничества с компанией http://satellite-soft.ru . 
 Изначально использовался переписанный мною [deep-sort](https://arxiv.org/abs/1703.07402) на 
-Rust (код доступен по <https://git.aidev.ru/andrey/deep-sort>) затем был разработан 
+Rust (код доступен по <https://github.com/andreytkachenko/deep-sort>), затем был разработан 
 улучшенный подход в предсказании учитывающий движение автомобилей по 
-кривой (квадратичной параболе) - [qtrack](https://git.aidev.ru/andrey/qtrack). 
+кривой (квадратичной параболе) - [qtrack](https://github.com/andreytkachenko/qtrack). 
 
 Проект завершен.
 
 #### Исследование - дообучение языковой модели (LM) для системы разпознавания речи на базе VOSK
-В рамках проекта (по заказу RingDNA) был разработан сервер по переводу речи в текст (STT) 
-на базе [VOSK](https://github.com/alphacep/vosk-api), а также дообучена языковая модель 
-по представленному датасету. Была также предпринята попытка дообучения акустической модели. 
+В рамках проекта (по заказу RingDNA) был разработан многопоточный сервер транскрипции телефонной речи 
+в текст (STT) на языке Rust: речь нарезается по паузам с помощью библиотеки [VAD](https://github.com/dpirch/libfvad), 
+отрезки подаются на вход [VOSK](https://github.com/alphacep/vosk-api), также разработаны биндинги к библиотекам. 
+Дообучена языковая модель по представленному датасету; была также предпринята попытка дообучения акустической модели. 
 
 Проект завершен.
 
 #### Исследование в области применения технологий constraint programming в анализе текста
 К сожалению, исследования были начаты в рамках стартапа, который не смог состояться. 
 Но были проведены весьма интересные изыскания. Был выбран открытый проект и базовой 
-фунциональностью [puzzle-solver](https://git.aidev.ru/andrey/puzzle-solver) и доработана 
+фунциональностью [puzzle-solver](https://github.com/andreytkachenko/puzzle-solver) и доработана 
 поддежка [диапазонных чисел](https://gitlab.com/bit-refined/ranges/), а также начата 
 разработка по адаптации данного решателя к дереву [FST](https://en.wikipedia.org/wiki/Finite-state_transducer) которое было сгенерированно 
 по списку из команд для голосового помощника. 
@@ -69,19 +70,21 @@ Rust (код доступен по <https://git.aidev.ru/andrey/deep-sort>) за
 и подавления сигналов пришедших из других направлений (с помощью [NMF](https://en.wikipedia.org/wiki/Non-negative_matrix_factorization) и 
 [Dictionary Learning](https://en.wikipedia.org/wiki/Sparse_dictionary_learning)). 
 
-Исходный код планирую опубликовать, пока не доступен.
+Исходный код опубликован в составе проекта [voss](https://github.com/andreytkachenko/voss) — 
+real-time обработка 6-микрофонного массива (DOA, трекинг источников, beamforming, подавление 
+поздней реверберации) и полностью Rust-реализация ASR.
 
 #### Исследование - эффективное использование алгоритмом кешей процессора
 Целью данной работы было исследовать техники оптимизации и проблемы возникающие при оптимизации работы с памятью сложных алгоритмов. 
 В качестве алгоритма был выбран алгоритм матричного умножения. 
 
-Результат - [gemm](https://git.aidev.ru/andrey/gemm)
+Результат - [gemm](https://github.com/andreytkachenko/gemm)
 
 #### Исследование алгоритмов лежащих в основе технологий нейросетей
 Целью данной работы было детально исследовать работу различных типов слоев 
 нейросетей (свертка, pooling, batch normalization etc.) и их обучение, а также различные типы оптимизаторов.
 
-Результат - [yarnn](https://git.aidev.ru/andrey/yarnn)
+Результат - [yarnn](https://github.com/andreytkachenko/yarnn)
 
 #### Исследование - возможность создания иерархической структуры Sparce Coding
 Собственная исследовательская работа. Цель - создание алгоритмов разпознавание объектов 
@@ -105,15 +108,51 @@ Rust (код доступен по <https://git.aidev.ru/andrey/deep-sort>) за
 как между компонентами в рамках одной программы так и между приложениями с помощью Redis, RabbitMQ, Kafka или TCP(QUIC). 
 Библиотека используется на нескольких проектах и эффективно организует большое количество очередей и асинхронных задач. 
 
-Код проекта - [MessageBus](https://git.aidev.ru/andrey/messagebus)
-
-#### Сервер транскрипции телефонной речи в текст (STT) на базе [VOSK](https://github.com/alphacep/vosk-api)
-Разработан многопоточный сервер на языке Rust, нарезающий текст по паузам с помощью библиотеки [VAD](https://github.com/dpirch/libfvad) 
-и подающий отрезки на вход [VOSK](https://github.com/alphacep/vosk-api), а также биндинги к библиотекам.
+Код проекта - [MessageBus](https://git.aidev.ru/andrey/messagebus), публичное демо - <https://github.com/andreytkachenko/messagebus-demo>
 
 #### Система детектирования ДТП по камерам наружного наблюдения за дорожной обстановкой
 Сервер, обрабатывающий много потоков видео (RTSP), поиск объектов на кадрах, 
 трекинг объектов, детекторы различных событий/ситуаций, хранилище с функцией ротации, связь с внешней системой принятия решения.
+
+# Проекты
+
+#### QTrack — трекинг объектов с квадратичными траекториями
+Многоцелевой трекер на Rust: линейные/квадратичные модели траекторий + венгерское назначение,
+стабильные идентификаторы через окклюзии, не зависит от конкретного детектора.
+<https://github.com/andreytkachenko/qtrack>
+
+#### VACC — видео-кодеки на Rust без C
+Воркспейс декодирования/кодирования видео с пятью заменяемыми бэкендами: Vulkan Video,
+NVIDIA NVDEC (cuvid), VAAPI, плюс два чисто-Rust CPU-декодера (H.264 - порт ядра edge264,
+H.265 - порт ядер hevc.js). Декодирование H.264/HEVC/VP9/AV1, кодирование H.264,
+авто-фолбэк между бэкендами, byte-exact валидация против FFmpeg.
+<https://github.com/andreytkachenko/vacc>
+
+#### VOSS — speech-to-intent на 6-микрофонном массиве, полностью на Rust
+Real-time цепочка: DOA (SRP-PHAT) → Kalman-трекинг источников → MVDR-beamforming →
+подавление поздней реверберации → ASR (чисто-Rust реализация nnet3 chain, HCLG/WFST, i-vector)
+→ SGL-грамматики со слот-маппингом (голосовой калькулятор). Real-time с запасом ~3x
+на 4× Cortex-A7 @ 1.2 GHz (RK3229, NEON).
+<https://github.com/andreytkachenko/voss>
+
+#### HHSR (busr) — burst super-resolution на Rust + wgpu
+GPU-переписывание Handheld Multi-Frame Super-Resolution: все операции над пикселями —
+WGSL compute-шейдеры на Vulkan, FFT-based merge mode (в стиле Burst Photo), u16-текстуры
+для RAW-бурстов, golden-тесты каждого этапа против CPU-референса (rustfft).
+Исходный код пока не публикуется.
+
+#### Другие открытые проекты
+- [Similari](https://github.com/andreytkachenko/Similari) — фреймворк для высокопроизводительных real-time multi-object трекеров
+- [deep-sort](https://github.com/andreytkachenko/deep-sort) — DeepSORT алгоритм на Rust
+- [hnsw](https://github.com/andreytkachenko/hnsw) — векторный индекс HNSW
+- [gemm](https://github.com/andreytkachenko/gemm) — матричное умножение с учетом кешей процессора
+- [yarnn](https://github.com/andreytkachenko/yarnn) — исследовательский нейросетевой фреймворк
+- [puzzle-solver](https://github.com/andreytkachenko/puzzle-solver) — constraint-решатель
+- [cros-libva](https://github.com/andreytkachenko/cros-libva), [libde265-rust](https://github.com/andreytkachenko/libde265-rust), [openh264-rs](https://github.com/andreytkachenko/openh264-rs) — Rust-биндинги видео-кодеков (VAAPI, OpenHEVC, OpenH264)
+- [rawloader](https://github.com/andreytkachenko/rawloader) — извлечение RAW-данных и метаданных из фотокамер
+- [wavy](https://github.com/andreytkachenko/wavy) — асинхронная запись/воспроизведение аудио
+- [viuer](https://github.com/andreytkachenko/viuer) — отображение изображений в терминале
+- [milvus-sdk-rust](https://github.com/andreytkachenko/milvus-sdk-rust) — Rust SDK для Milvus
 
 # Опыт работы
 
