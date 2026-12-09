@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV — Andrey Tkachenko · AIDev</title>
+<meta name="description" content="CV: Andrey Tkachenko — AI engineering, Rust, computer vision, speech recognition.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0e13'/%3E%3Cpath d='M20 48 L32 14 L44 48 M26 37 H38' stroke='%234da3ff' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root {
+  --bg: #0b0e13; --bg2: #0f131b; --card: #121722; --card2: #161d2b;
+  --border: #232c3d; --border2: #31405c;
+  --text: #e6ebf4; --muted: #97a1b5; --dim: #5d6778;
+  --blue: #4da3ff; --teal: #67e0c3; --amber: #f0a860; --purple: #b48cff;
+  --mono: ui-monospace, "SF Mono", "Cascadia Code", "JetBrains Mono", Menlo, Consolas, monospace;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg); color: var(--text);
+  font-family: var(--sans); font-size: 16px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: rgba(77, 163, 255, .35); }
+a { color: var(--blue); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+.nav {
+  position: fixed; inset: 0 0 auto 0; z-index: 50;
+  backdrop-filter: blur(14px);
+  background: rgba(11, 14, 19, .72);
+  border-bottom: 1px solid transparent;
+  transition: border-color .25s, background .25s;
+}
+.nav.scrolled { border-bottom-color: var(--border); background: rgba(11, 14, 19, .9); }
+.nav-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.logo { display: flex; align-items: center; gap: 10px; font-family: var(--mono); font-weight: 700; font-size: 17px; color: var(--text); letter-spacing: .3px; }
+.logo:hover { text-decoration: none; }
+.logo-mark {
+  width: 30px; height: 30px; border-radius: 8px;
+  background: linear-gradient(135deg, #14243d, #0e2a28);
+  border: 1px solid var(--border2);
+  display: grid; place-items: center; font-size: 14px; color: var(--blue);
+}
+.nav-links { display: flex; align-items: center; gap: 26px; }
+.nav-links a { color: var(--muted); font-size: 14.5px; font-weight: 500; }
+.nav-links a:hover { color: var(--text); text-decoration: none; }
+.nav-links a.on { color: var(--text); }
+.nav-lang {
+  font-family: var(--mono); font-size: 12.5px !important; letter-spacing: .4px;
+  color: var(--dim) !important;
+}
+.nav-lang:hover { color: var(--dim) !important; }
+.nav-lang .on { color: var(--blue) !important; }
+.nav-gh {
+  display: inline-flex; align-items: center; gap: 7px;
+  border: 1px solid var(--border2); border-radius: 8px;
+  padding: 6px 12px; font-size: 13.5px !important; color: var(--text) !important;
+  transition: border-color .2s, background .2s;
+}
+.nav-gh:hover { background: var(--card2); border-color: var(--blue); }
+.nav-gh svg { width: 15px; height: 15px; fill: currentColor; }
+main { max-width: 860px; margin: 0 auto; padding: 112px 24px 90px; }
+.md h1 { font-size: 30px; letter-spacing: -.6px; margin: 44px 0 18px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
+.md h1:first-child { margin-top: 0; }
+.md h1 { color: var(--text); }
+.md h4 { font-size: 17px; margin: 30px 0 10px; color: var(--teal); font-weight: 700; }
+.md p { margin: 12px 0; color: var(--muted); }
+.md p b, .md li b { color: var(--text); font-weight: 600; }
+.md ul { margin: 12px 0 12px 22px; }
+.md li { margin: 6px 0; color: var(--muted); }
+.md img { border-radius: 14px; border: 1px solid var(--border2); margin: 8px 0 8px 18px; max-width: 250px; box-shadow: 0 14px 40px rgba(0,0,0,.4); }
+.md code { font-family: var(--mono); font-size: .88em; background: var(--card); border: 1px solid var(--border); border-radius: 5px; padding: 1.5px 6px; }
+.md strong { color: var(--text); }
+footer { border-top: 1px solid var(--border); background: var(--bg2); }
+.foot { max-width: 860px; margin: 0 auto; padding: 26px 24px; display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; color: var(--dim); font-size: 13px; }
+.foot a { color: var(--muted); }
+.foot a:hover { color: var(--text); }
+.foot-mono { font-family: var(--mono); font-size: 12px; }
+@media (max-width: 600px) { .md img { margin-left: 0; } }
+</style>
+</head>
+<body>
+<nav class="nav" id="nav">
+  <div class="container nav-inner">
+    <a class="logo" href="/"><span class="logo-mark">A</span>AIDev</a>
+    <div class="nav-links">
+      <a href="/#projects">Projects</a>
+      <a href="/#about">About</a>
+      <a href="/cv" class="on">CV</a>
+      <a class="nav-lang" href="/cv" title="Русская версия">RU / <span class="on">EN</span></a>
+      <a class="nav-gh" href="https://github.com/andreytkachenko" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </div>
+</nav>
+<main class="md">
+<h1>General information</h1>
+<p><a href="/uploads/cv.pdf" download style="display:inline-block;padding:8px 18px;background:#173a5e;color:#fff;text-decoration:none;border-radius:6px;font-weight:bold">&#11015; Download CV (PDF)</a></p>
+<p><img title="Me" src="/uploads/me.jpg" width="250" align="right"/></p>
+<h3>Andrey A. Tkachenko</h3>
+<ul>
+<li><strong>Date of birth:</strong> 12.12.1988 (38 years old)</li>
+<li><strong>Phone:</strong> +7 987 317 99 92</li>
+<li><strong>Email:</strong> andrey@aidev.ru</li>
+<li><strong>Residence:</strong> Mytishchi, Russian Federation</li>
+<li><strong>Total development experience:</strong> 15+ years</li>
+<li><strong>Github:</strong> https://github.com/andreytkachenko/</li>
+<li><strong>Education:</strong> higher (specialist degree)</li>
+<li><strong>Foreign languages:</strong> English — Upper-Intermediate</li>
+</ul>
+<h1>Education</h1>
+<p><strong>Saratov State Technical University named after Yu. A. Gagarin</strong></p>
+<p>Faculty of Electronic Engineering and Instrument Making</p>
+<p>Major: Control and Informatics in Technical Systems</p>
+<p>2007-2012</p>
+<h1>Key skills</h1>
+<ul>
+<li>Rust, Python, Rescript, PostgreSQL, NLP, Computer Vision, Onnx, Speech Recognition, Kubernetes, WebAssembly, Git, Linux </li>
+</ul>
+<h1>Research &amp; Development</h1>
+<h4>Research in object tracking</h4>
+<p>The research was conducted while developing a traffic-accident detection system
+based on roadside surveillance cameras, in cooperation with http://satellite-soft.ru .
+Initially I used my Rust reimplementation of <a href="https://arxiv.org/abs/1703.07402">deep-sort</a>
+(code available at <a href="https://github.com/andreytkachenko/deep-sort">https://github.com/andreytkachenko/deep-sort</a>), then developed
+an improved prediction approach that accounts for vehicles moving along
+a curve (quadratic parabola) - <a href="https://github.com/andreytkachenko/qtrack">qtrack</a>. </p>
+<p>Project completed.</p>
+<h4>Research - fine-tuning the language model (LM) of a VOSK-based speech recognition system</h4>
+<p>As part of the project (commissioned by RingDNA) I developed a multithreaded telephone speech
+to text (STT) transcription server in Rust: speech is segmented at pauses with the <a href="https://github.com/dpirch/libfvad">VAD</a> library,
+segments are fed to <a href="https://github.com/alphacep/vosk-api">VOSK</a>, and bindings to the libraries were also developed.
+The language model was fine-tuned on the provided dataset; an attempt was also made to fine-tune the acoustic model. </p>
+<p>Project completed.</p>
+<h4>Research on applying constraint programming techniques to text analysis</h4>
+<p>Unfortunately, the research started within a startup that did not materialize.
+Still, quite interesting work was done. I took the open-source
+<a href="https://github.com/andreytkachenko/puzzle-solver">puzzle-solver</a> project as a core and extended
+support for <a href="https://gitlab.com/bit-refined/ranges/">range (interval) numbers</a>, and started
+adapting the solver to an <a href="https://en.wikipedia.org/wiki/Finite-state_transducer">FST</a> tree generated
+from a list of voice-assistant commands. </p>
+<p>Project not completed.</p>
+<h4>Research - stack processor in Verilog</h4>
+<p>As a university course project I developed a processor with a minimal instruction set of <a href="https://en.wikipedia.org/wiki/Forth_(programming_language)">Forth</a>.
+Plus a compiler from <a href="https://en.wikipedia.org/wiki/Forth_(programming_language)">Forth</a>. </p>
+<p>The source code is planned to be published; not available yet.</p>
+<h4>Research - background noise suppression from a microphone array</h4>
+<p>Noise suppression for voice-assistant command recognition via source direction selection (<a href="https://en.wikipedia.org/wiki/Direction_of_arrival">DOA</a>)
+and suppression of signals arriving from other directions (using <a href="https://en.wikipedia.org/wiki/Non-negative_matrix_factorization">NMF</a> and
+<a href="https://en.wikipedia.org/wiki/Sparse_dictionary_learning">Dictionary Learning</a>). </p>
+<p>The source code has been published as part of the <a href="https://github.com/andreytkachenko/voss">voss</a> project —
+real-time processing of a 6-microphone array (DOA, source tracking, beamforming, late
+reverberation suppression) and a fully Rust-based ASR implementation.</p>
+<h4>Research - efficient use of processor caches by algorithms</h4>
+<p>The goal of this work was to study optimization techniques and the problems that arise when optimizing memory
+access in complex algorithms. The chosen algorithm was matrix multiplication. </p>
+<p>Result - <a href="https://github.com/andreytkachenko/gemm">gemm</a></p>
+<h4>Research on the algorithms underlying neural-network technology</h4>
+<p>The goal of this work was to study in detail the operation of various
+neural-network layer types (convolution, pooling, batch normalization, etc.) and their training, as well as different types of optimizers.</p>
+<p>Result - <a href="https://github.com/andreytkachenko/yarnn">yarnn</a></p>
+<h4>Research - possibility of building a hierarchical Sparse Coding structure</h4>
+<p>Independent research. Goal - to create object-recognition algorithms
+for images (stereo pairs) with high accuracy, without a 'black box' neural network.
+A large amount of research work was done; the starting point was the
+<a href="https://en.wikipedia.org/wiki/Sparse_dictionary_learning">Dictionary Learning</a> algorithm, with attempts to cascade it (analog of neural-network layers),
+then the idea of adding invariance to transformations (scale, rotation) was implemented,
+the dictionary size was also made dynamic with indexed search, and then the
+learning principle was changed (the basic <a href="https://en.wikipedia.org/wiki/Matching_pursuit">OMP</a> principle remained,
+but the need for <a href="https://en.wikipedia.org/wiki/Singular_value_decomposition">SVD</a> disappeared, since the dictionary elements are
+orthogonal by nature - they are <a href="https://en.wikipedia.org/wiki/Quaternion">quaternions</a>, and their factorization is greatly simplified). </p>
+<p>No results from this research have been published and I do not plan to.</p>
+<h4>Indexed image search and semantic text search</h4>
+<p>Use of vector databases such as <a href="https://milvus.io/">Milvus</a> and <a href="https://qdrant.tech/">Qdrant</a>.
+Development of the <a href="https://github.com/milvus-io/milvus-sdk-rust">SDK</a> for <a href="https://milvus.io/">Milvus</a>.
+UI development in <a href="https://rescript-lang.org/">ReScript</a> + React.</p>
+<h4>High-efficiency system message bus</h4>
+<p>Message exchange both between components within a single program and between applications, using Redis, RabbitMQ, Kafka or TCP(QUIC).
+The library is used in several projects and efficiently organizes a large number of queues and asynchronous tasks. </p>
+<p>Project code - <a href="https://git.aidev.ru/andrey/messagebus">MessageBus</a>, public demo - <a href="https://github.com/andreytkachenko/messagebus-demo">https://github.com/andreytkachenko/messagebus-demo</a></p>
+<h4>Traffic-accident detection system for roadside surveillance cameras</h4>
+<p>A server processing multiple video streams (RTSP), object detection in frames,
+object tracking, detectors for various events/situations, storage with rotation, integration with an external decision-making system.</p>
+<h1>Projects</h1>
+<h4>QTrack — object tracking with quadratic trajectories</h4>
+<p>Multi-target tracker in Rust: linear/quadratic trajectory models + Hungarian assignment,
+stable identities through occlusions, detector-agnostic.
+<a href="https://github.com/andreytkachenko/qtrack">https://github.com/andreytkachenko/qtrack</a></p>
+<h4>VACC — video codecs in Rust without C</h4>
+<p>Video encode/decode workspace with five interchangeable backends: Vulkan Video,
+NVIDIA NVDEC (cuvid), VAAPI, plus two pure-Rust CPU decoders (H.264 - a port of the edge264 core,
+H.265 - a port of the hevc.js core). Decodes H.264/HEVC/VP9/AV1, encodes H.264,
+automatic fallback between backends, byte-exact validation against FFmpeg.
+<a href="https://github.com/andreytkachenko/vacc">https://github.com/andreytkachenko/vacc</a></p>
+<h4>VOSS — speech-to-intent on a 6-microphone array, fully in Rust</h4>
+<p>Real-time pipeline: DOA (SRP-PHAT) → Kalman source tracking → MVDR beamforming →
+late reverberation suppression → ASR (pure-Rust nnet3 chain, HCLG/WFST, i-vector)
+→ SGL grammars with slot mapping (voice calculator). Real-time with ~3x headroom
+on 4× Cortex-A7 @ 1.2 GHz (RK3229, NEON).
+<a href="https://github.com/andreytkachenko/voss">https://github.com/andreytkachenko/voss</a></p>
+<h4>HHSR (busr) — burst super-resolution in Rust + wgpu</h4>
+<p>GPU rewrite of Handheld Multi-Frame Super-Resolution: all pixel operations are
+WGSL compute shaders on Vulkan, FFT-based merge mode (Burst Photo style), u16 textures
+for RAW bursts, golden tests of every stage against a CPU reference (rustfft).
+Source code is not published yet.</p>
+<h4>Other open-source projects</h4>
+<ul>
+<li><a href="https://github.com/andreytkachenko/Similari">Similari</a> — a framework for high-performance real-time multi-object trackers</li>
+<li><a href="https://github.com/andreytkachenko/deep-sort">deep-sort</a> — the DeepSORT algorithm in Rust</li>
+<li><a href="https://github.com/andreytkachenko/hnsw">hnsw</a> — HNSW vector index</li>
+<li><a href="https://github.com/andreytkachenko/gemm">gemm</a> — matrix multiplication with processor caches in mind</li>
+<li><a href="https://github.com/andreytkachenko/yarnn">yarnn</a> — a research neural-network framework</li>
+<li><a href="https://github.com/andreytkachenko/puzzle-solver">puzzle-solver</a> — a constraint solver</li>
+<li><a href="https://github.com/andreytkachenko/cros-libva">cros-libva</a>, <a href="https://github.com/andreytkachenko/libde265-rust">libde265-rust</a>, <a href="https://github.com/andreytkachenko/openh264-rs">openh264-rs</a> — Rust bindings for video codecs (VAAPI, OpenHEVC, OpenH264)</li>
+<li><a href="https://github.com/andreytkachenko/rawloader">rawloader</a> — extracting RAW data and metadata from cameras</li>
+<li><a href="https://github.com/andreytkachenko/wavy">wavy</a> — asynchronous audio recording/playback</li>
+<li><a href="https://github.com/andreytkachenko/viuer">viuer</a> — image display in the terminal</li>
+<li><a href="https://github.com/andreytkachenko/milvus-sdk-rust">milvus-sdk-rust</a> — Rust SDK for Milvus</li>
+</ul>
+<h1>Work experience</h1>
+<h4>Lead Developer</h4>
+<ul>
+<li>October 2022 — present (2+ years)</li>
+<li>Russia, <a href="https://kryptonite.ru/">NPC "Kryptonite"</a> -
+Design and development of a Rust-based video analytics system.
+Online/offline video stream processing. Object and event detection.</li>
+</ul>
+<h4>Software Architect</h4>
+<ul>
+<li>November 2018 — October 2022 (3 years 11 months)</li>
+<li>USA, <a href="https://www.shakacode.com">ShakaCode LLC</a> -
+Design and development of high-load, large-data systems in Rust.
+Search and indexing systems. Duplicate data detection.
+Neural-network computer vision and NLP technologies.</li>
+</ul>
+<h4>Software Engineer</h4>
+<ul>
+<li>December 2015 — September 2018 (2 years 10 months)</li>
+<li>USA, <a href="http://www.timelinepi.com">TimelinePI Ltd.</a> -
+Development of an existing product (nodejs, postgres sql, AngularJS), development
+of algorithms for event-temporal data analysis based on neural networks.</li>
+</ul>
+<h4>Software Engineer</h4>
+<ul>
+<li>June 2015 — October 2015 (5 months)</li>
+<li>Ireland, <a href="https://tapastreet.com">Tapastreet Ltd.</a> -
+Development of a social-network hashtag-cloud analysis system (event extraction)</li>
+</ul>
+<h4>UI Engineer</h4>
+<ul>
+<li>August 2014 — June 2015 (11 months)</li>
+<li>Saratov, <a href="https://www.griddynamics.com">Grid Dynamics LLC</a> -
+Development and support of AngularJS projects for the https://www.ringcentral.com/ platform</li>
+</ul>
+<h4>Senior Software Engineer</h4>
+<ul>
+<li>March 2011 — August 2014 (3 years 6 months)</li>
+<li>Saratov, <a href="https://www.opensoftdev.ru">OpenSoft LLC</a> -
+Information technology, systems integration, automation of enterprise technological and business processes, IT consulting.
+Development and support of the http://overnightprints.com website</li>
+</ul>
+<h4>Web Developer</h4>
+<ul>
+<li>June 2008 — September 2010 (2 years 4 months)</li>
+<li>Saratov, <a href="http://itaccent.ru">IT Accent LLC</a> -
+Information technology, systems integration, software development.
+PHP and JavaScript website development.</li>
+</ul>
+<h1>Contributions to public projects</h1>
+<ul>
+<li><a href="https://github.com/helix-editor/helix">Helix</a> - https://github.com/helix-editor/helix/pulls?q=author%3Aandreytkachenko</li>
+<li><a href="https://github.com/milvus-io/milvus-sdk-rust">MilvusSDK</a> - https://github.com/milvus-io/milvus-sdk-rust/pulls?q=author%3Aandreytkachenko</li>
+</ul>
+<h1>Hobbies</h1>
+<p>Snowboarding, kitesurfing, kiteboarding, cycling trips, horse riding, rock climbing</p>
+</main>
+<footer>
+  <div class="foot">
+    <span>© 2026 AIDev · Andrey Tkachenko</span>
+    <span class="foot-mono">cv · last updated 2026-12</span>
+    <span><a href="/">← back to main</a></span>
+  </div>
+</footer>
+<script>
+var nav = document.getElementById('nav');
+addEventListener('scroll', function () { nav.classList.toggle('scrolled', scrollY > 8); }, { passive: true });
+</script>
+</body>
+</html>
